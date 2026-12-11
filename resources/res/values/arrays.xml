@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="audioReverb_entries">
+        <item>@string/audioReverb_entryDisable</item>
+        <item>@string/audioReverb_entryDefault</item>
+        <item>@string/audioReverb_entryGeneric</item>
+        <item>@string/audioReverb_entryPaddedCell</item>
+        <item>@string/audioReverb_entryRoom</item>
+        <item>@string/audioReverb_entryBathRoom</item>
+        <item>@string/audioReverb_entryLivingRoom</item>
+        <item>@string/audioReverb_entryStoneRoom</item>
+        <item>@string/audioReverb_entryAuditorium</item>
+        <item>@string/audioReverb_entryConcertHall</item>
+        <item>@string/audioReverb_entryCave</item>
+        <item>@string/audioReverb_entryArena</item>
+        <item>@string/audioReverb_entryHangar</item>
+        <item>@string/audioReverb_entryCarpetedHallway</item>
+        <item>@string/audioReverb_entryHallway</item>
+        <item>@string/audioReverb_entryStoneCorridor</item>
+        <item>@string/audioReverb_entryAlley</item>
+        <item>@string/audioReverb_entryForest</item>
+        <item>@string/audioReverb_entryCity</item>
+        <item>@string/audioReverb_entryMountains</item>
+        <item>@string/audioReverb_entryQuarry</item>
+        <item>@string/audioReverb_entryPlain</item>
+        <item>@string/audioReverb_entryParkingLot</item>
+        <item>@string/audioReverb_entrySewerPipe</item>
+        <item>@string/audioReverb_entryUnderWater</item>
+        <item>@string/audioReverb_entrySmallRoom</item>
+        <item>@string/audioReverb_entryMediumRoom</item>
+        <item>@string/audioReverb_entryLargeRoom</item>
+        <item>@string/audioReverb_entryMediumHall</item>
+        <item>@string/audioReverb_entryLargeHall</item>
+        <item>@string/audioReverb_entryPlate</item>
+    </array>
+    <array name="audioReverb_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+        <item>16</item>
+        <item>17</item>
+        <item>18</item>
+        <item>19</item>
+        <item>20</item>
+        <item>21</item>
+        <item>22</item>
+        <item>23</item>
+        <item>24</item>
+        <item>25</item>
+        <item>26</item>
+        <item>27</item>
+        <item>28</item>
+        <item>29</item>
+    </array>
+    <array name="gameDataStoragePriority_entries">
+        <item>@string/gameDataStoragePriority_entryExternal</item>
+        <item>@string/gameDataStoragePriority_entryInternal</item>
+    </array>
+    <array name="gameDataStoragePriority_values">
+        <item>external</item>
+        <item>internal</item>
+    </array>
+    <array name="gestureLayout_entries">
+        <item>@string/gestureLayout_entryHalfBottom</item>
+        <item>@string/gestureLayout_entryHalfMiddle</item>
+        <item>@string/gestureLayout_entryHalfTop</item>
+        <item>@string/gestureLayout_entryFull</item>
+    </array>
+    <array name="gestureLayout_values">
+        <item>half_bottom</item>
+        <item>half_middle</item>
+        <item>half_top</item>
+        <item>full</item>
+    </array>
+    <array name="gestureNames">
+        <item>@string/gestureName1</item>
+        <item>@string/gestureName2</item>
+        <item>@string/gestureName3</item>
+        <item>@string/gestureName4</item>
+        <item>@string/gestureName5</item>
+        <item>@string/gestureName6</item>
+        <item>@string/gestureName7</item>
+        <item>@string/gestureName8</item>
+    </array>
+    <array name="inputMenuActivity_entries">
+        <item>@string/inputDirDigitalUp_title</item>
+        <item>@string/inputDirDigitalDown_title</item>
+        <item>@string/inputDirDigitalLeft_title</item>
+        <item>@string/inputDirDigitalRight_title</item>
+        <item>@string/inputFunStart_title</item>
+        <item>@string/inputFunSelect_title</item>
+        <item>@string/inputButtonCtrl1_title</item>
+        <item>@string/inputButtonCtrl2_title</item>
+        <item>@string/inputButtonCtrl3_title</item>
+        <item>@string/inputButtonCtrl4_title</item>
+        <item>@string/inputButtonCtrl5_title</item>
+        <item>@string/inputButtonCtrl6_title</item>
+        <item>@string/inputShoulderL1_title</item>
+        <item>@string/inputShoulderR1_title</item>
+        <item>@string/inputShoulderL2_title</item>
+        <item>@string/inputShoulderR2_title</item>
+        <item>@string/inputDirAnalogUp_title</item>
+        <item>@string/inputDirAnalogDown_title</item>
+        <item>@string/inputDirAnalogLeft_title</item>
+        <item>@string/inputDirAnalogRight_title</item>
+        <item>@string/inputDirRightAnalogUp_title</item>
+        <item>@string/inputDirRightAnalogDown_title</item>
+        <item>@string/inputDirRightAnalogLeft_title</item>
+        <item>@string/inputDirRightAnalogRight_title</item>
+        <item>@string/inputTriggerLeft_title</item>
+        <item>@string/inputTriggerRight_title</item>
+        <item>@string/functionGameshark_title</item>
+        <item>@string/functionSaveSlot_title</item>
+        <item>@string/functionLoadSlot_title</item>
+        <item>@string/functionStop_title</item>
+        <item>@string/functionPause_title</item>
+        <item>@string/functionFastForward_title</item>
+        <item>@string/functionBack_title</item>
+        <item>@string/functionMenu_title</item>
+        <item>@string/functionSolarSensorInc_title</item>
+        <item>@string/functionSolarSensorDec_title</item>
+    </array>
+    <array name="inputMenuActivity_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+        <item>16</item>
+        <item>17</item>
+        <item>18</item>
+        <item>19</item>
+        <item>20</item>
+        <item>21</item>
+        <item>22</item>
+        <item>23</item>
+        <item>24</item>
+        <item>25</item>
+        <item>26</item>
+        <item>27</item>
+        <item>28</item>
+        <item>30</item>
+        <item>31</item>
+        <item>32</item>
+        <item>37</item>
+        <item>38</item>
+        <item>39</item>
+        <item>40</item>
+    </array>
+    <array name="localeOverride_values">
+        <item />
+        <item>en</item>
+        <item>zh_CN</item>
+        <item>zh_TW</item>
+    </array>
+    <array name="n64EmuProfileLow_entries">
+        <item>@string/core_n64_emuProfileGlide64Fast</item>
+        <item>@string/core_n64_emuProfileGlide64Accurate</item>
+        <item>@string/core_n64_emuProfileGln64Fast</item>
+        <item>@string/core_n64_emuProfileGln64Accurate</item>
+        <item>@string/core_n64_emuProfileRiceFast</item>
+        <item>@string/core_n64_emuProfileRiceAccurate</item>
+    </array>
+    <array name="n64EmuProfileLow_values">
+        <item>Glide64-Fast</item>
+        <item>Glide64-Accurate</item>
+        <item>Gln64-Fast</item>
+        <item>Gln64-Accurate</item>
+        <item>Rice-Fast</item>
+        <item>Rice-Accurate</item>
+    </array>
+    <array name="n64EmuProfile_entries">
+        <item>@string/core_n64_emuProfileGlide64Accurate</item>
+        <item>@string/core_n64_emuProfileGlide64Fast</item>
+        <item>@string/core_n64_emuProfileGlideN64Fast</item>
+        <item>@string/core_n64_emuProfileGlideN64Medium</item>
+        <item>@string/core_n64_emuProfileGlideN64Accurate</item>
+        <item>@string/core_n64_emuProfileGlideN64VeryAccurate</item>
+        <item>@string/core_n64_emuProfileGln64Accurate</item>
+        <item>@string/core_n64_emuProfileGln64Fast</item>
+        <item>@string/core_n64_emuProfileRiceAccurate</item>
+        <item>@string/core_n64_emuProfileRiceFast</item>
+    </array>
+    <array name="n64EmuProfile_values">
+        <item>Glide64-Accurate</item>
+        <item>Glide64-Fast</item>
+        <item>GlideN64-Fast</item>
+        <item>GlideN64-Medium</item>
+        <item>GlideN64-Accurate</item>
+        <item>GlideN64-Very-Accurate</item>
+        <item>Gln64-Accurate</item>
+        <item>Gln64-Fast</item>
+        <item>Rice-Accurate</item>
+        <item>Rice-Fast</item>
+    </array>
+    <array name="pakType_entries">
+        <item>@string/menuItem_pak_empty</item>
+        <item>@string/menuItem_pak_mem</item>
+        <item>@string/menuItem_pak_rumble</item>
+        <item>@string/menuItem_pak_transfer</item>
+    </array>
+    <array name="pakType_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </array>
+    <array name="pluginInput_values">
+        <item />
+        <item>libemu_n64_input.so</item>
+    </array>
+    <array name="pluginRsp_entries">
+        <item>@string/core_n64_emuProfileDefault</item>
+        <item>@string/core_n64_rspEmuHLE</item>
+        <item>@string/core_n64_rspEmuCXD4HLE</item>
+    </array>
+    <array name="pluginRsp_values">
+        <item>default</item>
+        <item>rsp-hle</item>
+        <item>rsp-cxd4-hle</item>
+    </array>
+    <array name="pluginVideo_entries">
+        <item>@string/core_n64_emuProfileDefault</item>
+        <item>@string/core_n64_videoPluginGlide64</item>
+        <item>@string/core_n64_videoPluginGliden64</item>
+        <item>@string/core_n64_videoPluginGln64</item>
+        <item>@string/core_n64_videoPluginRice</item>
+        <item>@string/core_n64_videoPluginAngrylion</item>
+    </array>
+    <array name="pluginVideo_values">
+        <item>default</item>
+        <item>libmupen64plus-video-glide64mk2.so</item>
+        <item>libmupen64plus-video-gliden64.so</item>
+        <item>libmupen64plus-video-gln64.so</item>
+        <item>libmupen64plus-video-rice.so</item>
+        <item>libmupen64plus-video-angrylion-rdp-plus.so</item>
+    </array>
+    <array name="r4300Emulator_entries">
+        <item>@string/core_n64_emuProfileDefault</item>
+        <item>@string/core_n64_r4300EmuPureInterp</item>
+        <item>@string/core_n64_r4300EmuCacheInterp</item>
+        <item>@string/core_n64_r4300EmuDynarec</item>
+    </array>
+    <array name="r4300Emulator_values">
+        <item>default</item>
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </array>
+    <array name="screenMenuPosition_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </array>
+    <array name="slotMark_entries">
+        <item>@string/slot_mark_temporary</item>
+        <item>@string/slot_mark_normal</item>
+        <item>@string/slot_mark_important</item>
+    </array>
+    <array name="touchscreenAutoHold_entries">
+        <item>@string/touchscreenAutoHold_entryDisabled</item>
+        <item>@string/touchscreenAutoHold_entryLongPress</item>
+        <item>@string/touchscreenAutoHold_entrySlideOut</item>
+    </array>
+    <array name="touchscreenAutoHold_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </array>
+    <array name="touchscreenAutoHoldables_entries">
+        <item>@string/inputButtonCtrl1_title</item>
+        <item>@string/inputButtonCtrl2_title</item>
+        <item>@string/inputButtonCtrl3_title</item>
+        <item>@string/inputButtonCtrl4_title</item>
+        <item>@string/inputButtonCtrl5_title</item>
+        <item>@string/inputButtonCtrl6_title</item>
+        <item>@string/inputShoulderL1_title</item>
+        <item>@string/inputShoulderR1_title</item>
+        <item>@string/inputShoulderL2_title</item>
+        <item>@string/inputShoulderR2_title</item>
+    </array>
+    <array name="touchscreenAutoHoldables_values">
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+    </array>
+    <array name="touchscreenDpadWays_entries">
+        <item>@string/touchscreenDpadWays_entry8ways</item>
+        <item>@string/touchscreenDpadWays_entry4ways</item>
+    </array>
+    <array name="touchscreenDpadWays_values">
+        <item>8ways</item>
+        <item>4ways</item>
+    </array>
+    <array name="touchscreenDpad_entries">
+        <item>@string/touchscreenDpad_entryAuto</item>
+        <item>@string/touchscreenDpad_entryDigital</item>
+        <item>@string/touchscreenDpad_entryAnalog</item>
+        <item>@string/touchscreenDpad_entryAll</item>
+    </array>
+    <array name="touchscreenDpad_values">
+        <item>auto</item>
+        <item>digital</item>
+        <item>analog</item>
+        <item>both</item>
+    </array>
+    <array name="touchscreenHeight_values">
+        <item />
+        <item>_full</item>
+        <item>_half</item>
+    </array>
+    <array name="touchscreenStyle_entries">
+        <item>@string/touchscreenStyle_entryOutline</item>
+        <item>@string/touchscreenStyle_entryShaded</item>
+    </array>
+    <array name="touchscreenStyle_values">
+        <item>outline_simple</item>
+        <item>solid_semitrans</item>
+    </array>
+    <array name="videoFilter_entries">
+        <item>@string/videoFilter_entryLinear</item>
+        <item>@string/videoFilter_entryNearest</item>
+    </array>
+    <array name="videoFilter_values">
+        <item>0</item>
+        <item>1</item>
+    </array>
+    <array name="videoOrientation_entries">
+        <item>@string/videoOrientation_entryAuto</item>
+        <item>@string/videoOrientation_entryLandscape</item>
+        <item>@string/videoOrientation_entryReverseLandscape</item>
+        <item>@string/videoOrientation_entryPortrait</item>
+        <item>@string/videoOrientation_entryReversePortrait</item>
+    </array>
+    <array name="videoOrientation_values">
+        <item>-1</item>
+        <item>0</item>
+        <item>8</item>
+        <item>1</item>
+        <item>9</item>
+    </array>
+    <array name="videoPosition_entries">
+        <item>@string/videoPosition_entryTop</item>
+        <item>@string/videoPosition_entryMiddle</item>
+        <item>@string/videoPosition_entryBottom</item>
+    </array>
+    <array name="videoPosition_values">
+        <item>48</item>
+        <item>16</item>
+        <item>80</item>
+    </array>
+    <array name="videoResolution_entries">
+        <item>@string/videoResolution_entryNative</item>
+        <item>@string/videoResolution_entry1</item>
+        <item>@string/videoResolution_entry2</item>
+        <item>@string/videoResolution_entry3</item>
+        <item>@string/videoResolution_entry4</item>
+    </array>
+    <array name="videoResolution_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+    </array>
+    <array name="videoScaling_entries">
+        <item>@string/videoScaling_entryNone</item>
+        <item>@string/videoScaling_entryZoom</item>
+        <item>@string/videoScaling_entryStretch</item>
+    </array>
+    <array name="videoScaling_values">
+        <item>none</item>
+        <item>zoom</item>
+        <item>stretch</item>
+    </array>
+</resources>

@@ -1,0 +1,9 @@
+-- Credit --
+
+This plugin is a port of Stella. The plugin is open-source and licensed under the GNU GPL. 
+
+The base functions of this emulator core in app are free, but donations to the developers are welcome.
+
+For more information, please visit:
+https://stella-emu.github.io/
+

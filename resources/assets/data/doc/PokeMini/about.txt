@@ -1,0 +1,6 @@
+-- Credit --
+
+This plugin is a port of PokeMini. The plugin is open-source and licensed under the GNU GPL-3.0.
+  
+For more information, please visit:
+https://sourceforge.net/projects/pokemini/

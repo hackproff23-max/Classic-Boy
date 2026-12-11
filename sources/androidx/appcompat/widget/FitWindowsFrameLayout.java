@@ -1,0 +1,38 @@
+package androidx.appcompat.widget;
+
+import android.content.Context;
+import android.graphics.Rect;
+import android.util.AttributeSet;
+import android.widget.FrameLayout;
+import c.b.k.o;
+import c.b.q.g0;
+import c.h.l.y;
+
+/* JADX INFO: loaded from: classes.dex */
+public class FitWindowsFrameLayout extends FrameLayout implements g0 {
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public g0.a f111b;
+
+    public FitWindowsFrameLayout(Context context) {
+        super(context);
+    }
+
+    public FitWindowsFrameLayout(Context context, AttributeSet attributeSet) {
+        super(context, attributeSet);
+    }
+
+    @Override // android.view.View
+    public boolean fitSystemWindows(Rect rect) {
+        g0.a aVar = this.f111b;
+        if (aVar != null) {
+            rect.top = ((o) aVar).a.a((y) null, rect);
+        }
+        return super.fitSystemWindows(rect);
+    }
+
+    @Override // c.b.q.g0
+    public void setOnFitSystemWindowsListener(g0.a aVar) {
+        this.f111b = aVar;
+    }
+}

@@ -1,0 +1,1 @@
+Put rom here for auto-run test mode. 

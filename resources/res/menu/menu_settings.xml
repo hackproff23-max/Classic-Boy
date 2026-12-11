@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:icon="@drawable/ic_undo"
+        android:id="@+id/menuItem_reset"
+        android:title="@string/pathPreference_reset"
+        app:showAsAction="withText|ifRoom"/>
+    <item
+        android:icon="@drawable/ic_help"
+        android:id="@+id/menuItem_help"
+        android:title="@string/actionHelp_title"
+        app:showAsAction="withText|ifRoom"/>
+</menu>

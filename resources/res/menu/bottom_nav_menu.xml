@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:icon="@drawable/ic_extension"
+        android:id="@+id/menuItem_newCore"
+        android:title="@string/menuItem_plugins"
+        app:showAsAction="ifRoom"/>
+    <item
+        android:icon="@drawable/ic_folder_game"
+        android:id="@+id/menuItem_browser"
+        android:title="@string/menuItem_browser"
+        app:showAsAction="ifRoom"/>
+    <item
+        android:icon="@drawable/ic_buy"
+        android:id="@+id/menuItem_buy"
+        android:title="@string/menuItem_buy"
+        app:showAsAction="ifRoom"/>
+    <item
+        android:icon="@drawable/ic_settings"
+        android:id="@+id/menuItem_settings"
+        android:title="@string/menuItem_settings"
+        app:showAsAction="ifRoom"/>
+</menu>

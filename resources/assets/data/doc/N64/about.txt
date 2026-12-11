@@ -1,0 +1,6 @@
+-- Credit --
+
+The N64 plugin is a port of Mupen64Plus. The plugin is open-source and licensed under the GNU GPL-2.0. 
+
+For more information, please visit:
+https://mupen64plus.org/

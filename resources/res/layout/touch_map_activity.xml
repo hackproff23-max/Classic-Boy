@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <FrameLayout
+        android:id="@+id/contentView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/rotateButton"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="60dp"
+        android:insetLeft="0dp"
+        android:insetRight="0dp"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:onClick="onRotateButtonClick"
+        app:backgroundTint="@color/bg_grey_800"
+        app:icon="@drawable/ic_screen_rotation"
+        app:iconGravity="textStart"
+        app:iconPadding="0dp"
+        app:iconSize="55dp"
+        app:iconTint="@color/bg_grey_50"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:strokeColor="@color/bg_grey_50"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

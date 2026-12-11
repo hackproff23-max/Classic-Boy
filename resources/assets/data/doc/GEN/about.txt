@@ -1,0 +1,8 @@
+-- Credit --
+
+The Genesis/SegaCD/SMS plugin is a port of Genesis Plus GX. 
+
+The base functions of this emulator core in app are free, but donations to the developers are welcome.
+
+For more information, please visit:
+https://github.com/ekeeke/Genesis-Plus-GX

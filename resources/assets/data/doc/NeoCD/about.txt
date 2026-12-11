@@ -1,0 +1,7 @@
+-- Credit --
+
+The NeoCD plugin is a port of NeoCD-Libretro. The plugin is open-source and licensed under the GNU LGPL-3.0. 
+
+For more information, please visit:
+https://github.com/libretro/neocd_libretro
+

@@ -1,0 +1,7 @@
+-- Credit --
+
+The FBA plugin is a port of FB Alpha emulator core. 
+
+For more information, please visit :
+https://www.fbalpha.com/  
+

@@ -1,0 +1,124 @@
+package com.amazonaws.services.kms.model;
+
+import d.a.a.a.a;
+import java.io.Serializable;
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.List;
+
+/* JADX INFO: loaded from: classes.dex */
+public class ListAliasesResult implements Serializable {
+    public List<AliasListEntry> aliases = new ArrayList();
+    public String nextMarker;
+    public Boolean truncated;
+
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj == null || !(obj instanceof ListAliasesResult)) {
+            return false;
+        }
+        ListAliasesResult listAliasesResult = (ListAliasesResult) obj;
+        if ((listAliasesResult.getAliases() == null) ^ (getAliases() == null)) {
+            return false;
+        }
+        if (listAliasesResult.getAliases() != null && !listAliasesResult.getAliases().equals(getAliases())) {
+            return false;
+        }
+        if ((listAliasesResult.getNextMarker() == null) ^ (getNextMarker() == null)) {
+            return false;
+        }
+        if (listAliasesResult.getNextMarker() != null && !listAliasesResult.getNextMarker().equals(getNextMarker())) {
+            return false;
+        }
+        if ((listAliasesResult.getTruncated() == null) ^ (getTruncated() == null)) {
+            return false;
+        }
+        return listAliasesResult.getTruncated() == null || listAliasesResult.getTruncated().equals(getTruncated());
+    }
+
+    public List<AliasListEntry> getAliases() {
+        return this.aliases;
+    }
+
+    public String getNextMarker() {
+        return this.nextMarker;
+    }
+
+    public Boolean getTruncated() {
+        return this.truncated;
+    }
+
+    public int hashCode() {
+        return (((((getAliases() == null ? 0 : getAliases().hashCode()) + 31) * 31) + (getNextMarker() == null ? 0 : getNextMarker().hashCode())) * 31) + (getTruncated() != null ? getTruncated().hashCode() : 0);
+    }
+
+    public Boolean isTruncated() {
+        return this.truncated;
+    }
+
+    public void setAliases(Collection<AliasListEntry> collection) {
+        if (collection == null) {
+            this.aliases = null;
+        } else {
+            this.aliases = new ArrayList(collection);
+        }
+    }
+
+    public void setNextMarker(String str) {
+        this.nextMarker = str;
+    }
+
+    public void setTruncated(Boolean bool) {
+        this.truncated = bool;
+    }
+
+    public String toString() {
+        StringBuilder sbA = a.a("{");
+        if (getAliases() != null) {
+            StringBuilder sbA2 = a.a("Aliases: ");
+            sbA2.append(getAliases());
+            sbA2.append(",");
+            sbA.append(sbA2.toString());
+        }
+        if (getNextMarker() != null) {
+            StringBuilder sbA3 = a.a("NextMarker: ");
+            sbA3.append(getNextMarker());
+            sbA3.append(",");
+            sbA.append(sbA3.toString());
+        }
+        if (getTruncated() != null) {
+            StringBuilder sbA4 = a.a("Truncated: ");
+            sbA4.append(getTruncated());
+            sbA.append(sbA4.toString());
+        }
+        sbA.append("}");
+        return sbA.toString();
+    }
+
+    public ListAliasesResult withAliases(Collection<AliasListEntry> collection) {
+        setAliases(collection);
+        return this;
+    }
+
+    public ListAliasesResult withAliases(AliasListEntry... aliasListEntryArr) {
+        if (getAliases() == null) {
+            this.aliases = new ArrayList(aliasListEntryArr.length);
+        }
+        for (AliasListEntry aliasListEntry : aliasListEntryArr) {
+            this.aliases.add(aliasListEntry);
+        }
+        return this;
+    }
+
+    public ListAliasesResult withNextMarker(String str) {
+        this.nextMarker = str;
+        return this;
+    }
+
+    public ListAliasesResult withTruncated(Boolean bool) {
+        this.truncated = bool;
+        return this;
+    }
+}

@@ -1,0 +1,9 @@
+-- Credits --  
+
+The GB/GBC plugin is a port of VBA-M core. The plugin is open-source and licensed under the GNU GPL-2.0. 
+
+The base functions of this emulator core in app are free, but donations to the developers are welcome.
+
+For more information, please visit:
+http://vba-m.com
+

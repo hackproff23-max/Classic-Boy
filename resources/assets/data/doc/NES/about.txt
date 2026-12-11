@@ -1,0 +1,23 @@
+-- Credit --
+
+The NES plugin is a port of FCEU-mm. The plugin is open-source and licensed under the GNU GPL-2.0. 
+
+-- Developers --
+
+  * Aaron Oneal 
+  * BERO
+  * CaH4e3
+  * Joe Nahmias
+  * Mitsutaka
+  * Okazaki
+  * Paul
+  * Kuliniewicz
+  * Quietust
+  * Xodnizel
+  
+  ClassicBoy front-end:
+  * Godwin
+
+For more information, please visit:
+http://fceumm.sourceforge.net
+

@@ -1,0 +1,6 @@
+-- Credits -- 
+
+The PS1 plugin is a port of PCSX-ReARMed. The plugin is open-source and licensed under the GNU GPL-2.0. 
+
+For more information, please visit:
+https://github.com/notaz/pcsx_rearmed

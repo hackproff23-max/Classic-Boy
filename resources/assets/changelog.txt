@@ -1,0 +1,109 @@
+[1:1.0.0]
+- First release
+[2:1.1.0]
+- Added genplus-gx plugin
+- Added gngeo plugin
+[3:1.1.1]
+- Fixed a bug of multi-player controller mapping
+[4:1.1.2]
+- Improved performance
+[6:1.1.3]
+- Fixed a bug may caused ANR generating
+- Fixed a bug about MOGA controller detected
+- Fixed a bug advanced settings
+[7:1.1.4]
+- Fixed a bug of PS1 memory card loading
+- Fixed a bug of Sega MD multi-player
+- Fixed a bug of auto-state loading
+- Changed the multi-player enabled method.
+[8:1.1.5]
+- Supports full version functions without internet connecting  
+- Added file extractor to support *.rar, *.zip, *.7z and *.gz
+- Added file management settings
+- Added assets reload option
+- Modified watchdog timer to avoid PS1 crashed on low-end devices
+- Fixed a bug of APP crashes while launching rom
+[9:1.1.6]
+- Fixed a bug about crashes when BIOS selected in v1.1.5. 
+[10:1.1.7]
+- Fixed a bug of zip file extracting failure.
+- Disabled reminder if compressing archive only includes one file.
+[11:1.1.8]
+- Fixed a bug of icon display on Galaxy S4
+- Fixed a bug of disk switching in PS1 emulator
+- Fixed a bug of video aspect ratio in PS1 emulator
+- Added USB mass storage detected when APP starts
+- Fixed a bug of OpenGL that might cause APP crashed
+- Supports iCade controller
+- Added immersive full-screen mode for android KITKAT version
+- Optimizes the assets extracting function
+[16:1.2.0]
+- Changed action bar menu to context menu in game
+- Added the audio volume settings
+- Added cheats functions
+- Modified load/save UI
+- Added D-pad directional setting
+- Modified joystick/gamepad mapping function
+- Added game reset function
+- Fixed a bug of IAB
+[17:1.2.1]
+- Fixed a bug of controller button mapping in multi-player mode
+- Fixed a bug of immersive mode that does not hide navigation bar
+- Fixed a bug of controller profile loading
+[19:1.2.2]
+- Fixed a bug of APP crashed when launchs game if multi-player enabled
+- Fixed a bug of file extractor that may cause file format error or APP crash
+- Fixed a bug of overlay customization that doesn't display button size properly 
+- Fixed a bug of immersive mode when Volume button pressed
+- Fixed a bug of MOGA Pro controller button mapping in HID B mode
+- Fixed a bug of APP crash when opens cheats menu
+- Moved the archive extracting process in menu activity before game loading
+- Changed extractor options in files managerment settings.
+- Fixed a bug of progress dialog invisible while extracting archive
+- Fixed a bug of cancel function in large 7z archive extracting
+- Update FAQ, added question about archive extracting  
+[20:1.2.3]
+- Fixed a bug that cause incorrect key events during multi-buttons pressings.
+[21:1.2.4]
+- Fixed a bug that cause incorrect key events during multi-buttons pressings.
+- Fixed a bug of GBC plugin that may cause "file format error" when load a zip archive.
+[22:2.0.0]
+- Supports external plugins installation.
+- Supports BIOS detection and installation.
+- Supports controller auto binding after button remapping.
+- Supports DualShock controller for PS1 core.
+- Fixed bug of MOGA and Icade controller driver.
+- Fixed bugs of archive extractor.
+- Fixed bugs of emulator core exiting.
+- Application optimization.
+- Many other small changes/fixes. 
+[24:2.0.1]
+- Fixed a bug that causes APP crashed when running in Lollipop.
+- Removed the assets reload function
+[25:2.0.2]
+- Fixed a bug that causes PS1 "File format error!" on Lollipop platform.
+[26:2.0.3]
+- Fixed a bug that makes the game exit failed on some devices.
+[33:3.0.0]
+- Updated all the internal cores, fixed bugs and added x86 targets.
+- Refactored to support new android SDK of API 28.
+- Added new 7-zip extractors to support more formats of game archives.
+- Removed GPSP and VBA core, added mGBA core to support GBA/GBC/GB games for better performance.
+[48:5.0.0]
+- The frontend was re-built to be compatible with modern devices
+- All plugins were updated to 64-bit
+- Supports more plugins
+[51:5.03]
+- Updated strings resource.
+- Fixed a bug that causes crash when resumes a game before finishing last one.
+- Removed ROM moving dialog when plays a game by intent file.
+- Updated cores PlayStation.
+[53:5.04]
+- Change the default PlayStation plugin to PCSX_ReARMed, the BeetlePSX now is moved to Cloud and hide from 32-bit ARM
+- Added Game data import/export functions.
+- Other minor fixes and resources updated.
+[55:5.05]
+- Added issue report function for core debug usage.
+- Added touchscreen buttons filter function, user can select and hide the redundant buttons now.
+- Split the controller settings from advanced settings.
+- Updated some art resources

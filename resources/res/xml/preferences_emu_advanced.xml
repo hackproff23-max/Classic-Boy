@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:classicboy="http://schemas.android.com/apk/res-auto" android:key="screenAdvanced">
+    <androidx.preference.PreferenceCategory
+        android:title="@string/core_categoryInput"
+        android:key="categoryInputCustom"/>
+    <androidx.preference.PreferenceCategory
+        android:title="@string/core_categoryEmulation"
+        android:key="categoryCoreCustom">
+        <com.portableandroid.classicboy.preference.CompatibleListPreference
+            android:icon="@drawable/ic_system"
+            android:entries="@array/n64EmuProfile_entries"
+            android:title="@string/core_n64_emuProfileTitle"
+            android:key="N64_EmuProfile"
+            android:summary="@string/selectedValue"
+            android:defaultValue="@string/n64EmuProfile_default"
+            android:entryValues="@array/n64EmuProfile_values"/>
+        <com.portableandroid.classicboy.preference.CompatibleListPreference
+            android:icon="@drawable/ic_system"
+            android:entries="@array/n64EmuProfileLow_entries"
+            android:title="@string/core_n64_emuProfileTitle"
+            android:key="N64_EmuProfileLow"
+            android:summary="@string/selectedValue"
+            android:defaultValue="@string/n64EmuProfileLow_default"
+            android:entryValues="@array/n64EmuProfileLow_values"/>
+        <com.portableandroid.classicboy.preference.CompatibleListPreference
+            android:icon="@drawable/ic_system"
+            android:entries="@array/r4300Emulator_entries"
+            android:title="@string/core_n64_r4300EmuTitle"
+            android:key="N64_r4300Emulator"
+            android:summary="@string/selectedValue"
+            android:defaultValue="@string/r4300Emulator_default"
+            android:entryValues="@array/r4300Emulator_values"/>
+    </androidx.preference.PreferenceCategory>
+</androidx.preference.PreferenceScreen>

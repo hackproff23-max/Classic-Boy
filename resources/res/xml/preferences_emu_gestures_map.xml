@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:classicboy="http://schemas.android.com/apk/res-auto" android:key="screenGestureMap">
+    <androidx.preference.PreferenceCategory
+        android:title="@string/categoryGestureMapping"
+        android:key="categoryGestureMapping"/>
+    <androidx.preference.PreferenceCategory
+        android:title="@string/categoryGestureSettings"
+        android:key="categoryGestureSettings">
+        <androidx.preference.CheckBoxPreference
+            android:title="@string/gestureDpadEnable"
+            android:key="gestureDpadEnabled"
+            android:defaultValue="true"/>
+        <androidx.preference.CheckBoxPreference
+            android:title="@string/gestureHideButton"
+            android:key="gestureHideButtonEnabled"
+            android:defaultValue="true"/>
+        <com.portableandroid.classicboy.preference.CompatibleListPreference
+            android:entries="@array/gestureLayout_entries"
+            android:title="@string/gestureAreaLayout_title"
+            android:key="gestureLayout"
+            android:summary="@string/selectedValue"
+            android:defaultValue="@string/gestureLayout_default"
+            android:entryValues="@array/gestureLayout_values"/>
+        <androidx.preference.CheckBoxPreference
+            android:title="@string/gestureHideBorder"
+            android:key="gestureHideBorderEnabled"
+            android:defaultValue="false"/>
+        <androidx.preference.CheckBoxPreference
+            android:title="@string/gestureAreaSwap"
+            android:key="gestureAreaSwapEnabled"
+            android:defaultValue="false"/>
+    </androidx.preference.PreferenceCategory>
+</androidx.preference.PreferenceScreen>

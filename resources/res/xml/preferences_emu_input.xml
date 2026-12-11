@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:key="screenEmuInputMapping">
+    <androidx.preference.PreferenceCategory
+        android:title="@string/categoryGameInput_title"
+        android:key="categoryEmuGameInput"/>
+    <androidx.preference.PreferenceCategory
+        android:title="@string/categorySpecialFunction_title"
+        android:key="categoryEmuSpecialFunction">
+        <androidx.preference.Preference
+            android:icon="@drawable/ic_input_special"
+            android:title="@string/functionGameshark_title"
+            android:key="specialFunctionGameShark"
+            android:summary="@string/input_unmapping"/>
+        <androidx.preference.Preference
+            android:icon="@drawable/ic_input_special"
+            android:title="@string/functionSaveSlot_title"
+            android:key="specialFunctionSaveSlot"
+            android:summary="@string/input_unmapping"/>
+        <androidx.preference.Preference
+            android:icon="@drawable/ic_input_special"
+            android:title="@string/functionLoadSlot_title"
+            android:key="specialFunctionLoadSlot"
+            android:summary="@string/input_unmapping"/>
+        <androidx.preference.Preference
+            android:icon="@drawable/ic_input_special"
+            android:title="@string/functionStop_title"
+            android:key="specialFunctionStop"
+            android:summary="@string/input_unmapping"/>
+        <androidx.preference.Preference
+            android:icon="@drawable/ic_input_special"
+            android:title="@string/functionPause_title"
+            android:key="specialFunctionPause"
+            android:summary="@string/input_unmapping"/>
+        <androidx.preference.Preference
+            android:icon="@drawable/ic_input_special"
+            android:title="@string/functionBack_title"
+            android:key="specialFunctionBack"
+            android:summary="@string/input_unmapping"/>
+        <androidx.preference.Preference
+            android:icon="@drawable/ic_input_special"
+            android:title="@string/functionMenu_title"
+            android:key="specialFunctionMenu"
+            android:summary="@string/input_unmapping"/>
+    </androidx.preference.PreferenceCategory>
+</androidx.preference.PreferenceScreen>

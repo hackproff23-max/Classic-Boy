@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/toggleSwitch"
+        android:title=""
+        app:actionViewClass="androidx.appcompat.widget.SwitchCompat"
+        app:showAsAction="always"/>
+    <item
+        android:icon="@drawable/ic_undo"
+        android:id="@+id/menuItem_gestureDefault"
+        android:title="@string/menuItem_default"
+        app:showAsAction="withText|ifRoom"/>
+    <item
+        android:icon="@drawable/ic_system"
+        android:id="@+id/menuItem_gestureCalibration"
+        android:title="@string/gestureCalibration"
+        app:showAsAction="withText|ifRoom"/>
+</menu>
