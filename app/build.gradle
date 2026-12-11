@@ -1,0 +1,60 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.portableandroid.classicboy'
+    compileSdk 33
+
+    defaultConfig {
+        applicationId 'com.portableandroid.classicboy'
+        minSdk 16
+        targetSdk 29
+        versionCode 56
+        versionName '5.0.5'
+        multiDexEnabled true
+    }
+
+    buildTypes {
+        debug {
+            minifyEnabled false
+        }
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    // Codigo descompilado (JADX): sources/ e resources/ ficam na raiz do repo.
+    sourceSets {
+        main {
+            manifest.srcFile '../resources/AndroidManifest.xml'
+            java.srcDirs = ['../sources']
+            res.srcDirs = ['../resources/res']
+            assets.srcDirs = ['../resources/assets']
+            jniLibs.srcDirs = ['../resources/lib']
+        }
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+
+    packagingOptions {
+        exclude 'META-INF/*.SF'
+        exclude 'META-INF/*.DSA'
+        exclude 'META-INF/*.RSA'
+        pickFirst 'META-INF/androidx.*'
+    }
+}
+
+dependencies {
+    // Sem dependencias externas de proposito: androidx, play services e
+    // demais bibliotecas ja estao descompiladas dentro de sources/.
+    // Adicionar as mesmas bibliotecas aqui gera erro de classe duplicada.
+}
