@@ -42,7 +42,7 @@
     </style>
     <style name="MaterialAlertDialog.MaterialComponents.Title.Text.CenterStacked" parent="@style/Base.MaterialAlertDialog.MaterialComponents.Title.Text">
         <item name="android:layout_gravity">center</item>
-        <item name="android:textAlignment">textCenter</item>
+        <item name="android:textAlignment">center</item>
     </style>
     <style name="Platform.AppCompat" parent="@android:style/Theme.Holo">
         <item name="android:colorForeground">@color/foreground_material_dark</item>

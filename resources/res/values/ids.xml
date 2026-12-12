@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="id" name="content_text"/>
+    <item type="id" name="edit_query"/>
+    <item type="id" name="extra_badge"/>
+    <item type="id" name="guidance_breadcrumb"/>
+    <item type="id" name="guidance_icon"/>
+    <item type="id" name="guidance_title"/>
+    <item type="id" name="page_container"/>
+    <item type="id" name="title_text"/>
+</resources>
