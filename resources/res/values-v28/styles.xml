@@ -3,7 +3,7 @@
     <style name="AppTheme.FullScreen.Black" parent="@style/AppTheme.FullScreen">
         <item name="android:colorBackground">@android:color/black</item>
         <item name="android:windowBackground">@android:color/black</item>
-        <item name="android:windowLayoutInDisplayCutoutMode">2</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">never</item>
     </style>
     <style name="Base.Theme.AppCompat" parent="@style/Base.V28.Theme.AppCompat">
     </style>
